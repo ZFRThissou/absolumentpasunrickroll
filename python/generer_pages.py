@@ -284,7 +284,9 @@ def construire_page(meme, lies):
     <meta name="theme-color" content="#ffffff">
     <link href="/css/style.css" rel="stylesheet">
     <link href="/css/meme.css" rel="stylesheet">
-    <link rel="icon" type="image/png" href="/image/logo/logo.png">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="/image/logo/logo-192.png">
+    <link rel="apple-touch-icon" href="/image/logo/logo-180.png">
     <!-- Consentement + Analytics (+ AdSense si la page a une description) : doit rester le PREMIER script -->
     <script src="/js/consent.js"%(attribut_pub)s></script>
     <script src="/js/partager.js"></script>
